@@ -1,0 +1,19 @@
+# Dependencies
+node_modules/
+
+# Environment variables
+.env
+
+# Build files
+dist/
+build/
+
+# Python
+__pycache__/
+*.pyc
+
+# Uploads
+uploads/
+
+# VS Code
+.vscode/
